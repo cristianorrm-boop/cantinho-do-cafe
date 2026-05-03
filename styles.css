@@ -212,6 +212,8 @@ footer .img-logo-footer {
 .texto-footer {
     display: flex;
     flex-direction: column;
+    align-items: center;  
+    text-align: center;   
 }
 
 .texto-footer h2 {
@@ -223,6 +225,7 @@ footer .img-logo-footer {
     font-size: 16px;
     color: #6B3E26;
     margin-top: 10px;
+
 }
 
 .img-contatos {
